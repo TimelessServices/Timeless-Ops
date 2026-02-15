@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TimelessOps.Api/TimelessOps.Api.csproj" />
+    <Project Path="src/TimelessOps.Application/TimelessOps.Application.csproj" />
+    <Project Path="src/TimelessOps.Domain/TimelessOps.Domain.csproj" />
+    <Project Path="src/TimelessOps.Infrastructure/TimelessOps.Infrastructure.csproj" />
+    <Project Path="src/TimelessOps.Web/TimelessOps.Web.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "src\\TimelessOps.Api\\TimelessOps.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\TimelessOps.Web\\TimelessOps.Web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

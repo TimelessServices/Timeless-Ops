@@ -1,0 +1,12 @@
+C:\Users\adsal\WebDev\Timeless-Ops\src\TimelessOps.Domain\bin\Debug\net10.0\TimelessOps.Domain.deps.json
+C:\Users\adsal\WebDev\Timeless-Ops\src\TimelessOps.Domain\bin\Debug\net10.0\TimelessOps.Domain.dll
+C:\Users\adsal\WebDev\Timeless-Ops\src\TimelessOps.Domain\bin\Debug\net10.0\TimelessOps.Domain.pdb
+C:\Users\adsal\WebDev\Timeless-Ops\src\TimelessOps.Domain\obj\Debug\net10.0\TimelessOps.Domain.csproj.AssemblyReference.cache
+C:\Users\adsal\WebDev\Timeless-Ops\src\TimelessOps.Domain\obj\Debug\net10.0\TimelessOps.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adsal\WebDev\Timeless-Ops\src\TimelessOps.Domain\obj\Debug\net10.0\TimelessOps.Domain.AssemblyInfoInputs.cache
+C:\Users\adsal\WebDev\Timeless-Ops\src\TimelessOps.Domain\obj\Debug\net10.0\TimelessOps.Domain.AssemblyInfo.cs
+C:\Users\adsal\WebDev\Timeless-Ops\src\TimelessOps.Domain\obj\Debug\net10.0\TimelessOps.Domain.csproj.CoreCompileInputs.cache
+C:\Users\adsal\WebDev\Timeless-Ops\src\TimelessOps.Domain\obj\Debug\net10.0\TimelessOps.Domain.dll
+C:\Users\adsal\WebDev\Timeless-Ops\src\TimelessOps.Domain\obj\Debug\net10.0\refint\TimelessOps.Domain.dll
+C:\Users\adsal\WebDev\Timeless-Ops\src\TimelessOps.Domain\obj\Debug\net10.0\TimelessOps.Domain.pdb
+C:\Users\adsal\WebDev\Timeless-Ops\src\TimelessOps.Domain\obj\Debug\net10.0\ref\TimelessOps.Domain.dll

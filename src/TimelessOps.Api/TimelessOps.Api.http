@@ -1,0 +1,6 @@
+@TimelessOps.Api_HostAddress = http://localhost:1472
+
+GET {{TimelessOps.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
